@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 2 — 우리회사 삼성생명의 조직문화</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --samsung-navy: #003087;
+    --samsung-blue: #0066B3;
+    --samsung-light: #4A9FD4;
+    --samsung-pale: #D6E8F5;
+    --samsung-gold: #C8A96E;
+    --ink: #1A1A2E;
+    --warm-white: #FAFAF8;
+    --mid-gray: #8A8FA8;
+    --light-rule: #E2E8F0;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #2A2A3A;
+    font-family: 'Noto Sans KR', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    gap: 6px;
+  }
+
+  .page {
+    width: 559px;
+    min-height: 794px;
+    background: var(--warm-white);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.5);
+    animation: fadeUp 0.6s ease both;
+  }
+  .page:nth-child(1) { animation-delay: 0.0s; }
+  .page:nth-child(2) { animation-delay: 0.1s; }
+  .page:nth-child(3) { animation-delay: 0.2s; }
+  .page:nth-child(4) { animation-delay: 0.3s; }
+  .page:nth-child(5) { animation-delay: 0.4s; }
+  .page:nth-child(6) { animation-delay: 0.5s; }
+  .page:nth-child(7) { animation-delay: 0.6s; }
+  .page:nth-child(8) { animation-delay: 0.7s; }
+
+  @keyframes fadeUp {
+    from { opacity:0; transform:translateY(24px); }
+    to   { opacity:1; transform:translateY(0); }
+  }
+
+  .page-label {
+    position: absolute;
+    top: -26px; left: 0;
+    font-size: 11px; color: #888;
+    letter-spacing: 0.08em;
+    font-family: 'Noto Sans KR', sans-serif;
+  }
+
+  /* ── TYPOGRAPHY ── */
+  .section-label {
+    font-size: 12px; font-weight: 500;
+    letter-spacing: 0.28em;
+    color: var(--samsung-blue);
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  .section-label-light {
+    font-size: 12px; font-weight: 500;
+    letter-spacing: 0.28em;
+    color: var(--samsung-gold);
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  .headline {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 30px; font-weight: 700;
+    color: var(--ink);
+    line-height: 1.35; letter-spacing: -0.01em;
+    margin-bottom: 18px;
+  }
+  .headline-light {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 28px; font-weight: 700;
+    color: #fff; line-height: 1.35;
+    margin-bottom: 18px;
+  }
+  .body-text {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 14px; font-weight: 300;
+    color: #3A3A4A; line-height: 2.05;
+    letter-spacing: 0.01em;
+  }
+  .body-text-light {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 13.5px; font-weight: 300;
+    color: rgba(255,255,255,0.78);
+    line-height: 2.05;
+  }
+  .pull-quote {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 18px; font-weight: 600;
+    color: var(--samsung-navy);
+    line-height: 1.75; letter-spacing: 0.02em;
+    border-left: 3px solid var(--samsung-gold);
+    padding-left: 18px; margin: 22px 0;
+  }
+  .pull-quote-light {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 17px; font-weight: 600;
+    color: #fff; line-height: 1.75;
+    border-left: 3px solid var(--samsung-gold);
+    padding-left: 16px; margin: 20px 0;
+  }
+  .divider {
+    width: 32px; height: 1px;
+    background: var(--samsung-gold);
+    margin: 20px 0;
+  }
+  .divider-light {
+    width: 32px; height: 1px;
+    background: rgba(255,255,255,0.3);
+    margin: 20px 0;
+  }
+  .page-footer {
+    position: absolute;
+    bottom: 24px; left: 44px; right: 44px;
+    display: flex; justify-content: space-between; align-items: center;
+    border-top: 1px solid var(--light-rule);
+    padding-top: 10px;
+  }
+  .page-footer-dark {
+    position: absolute;
+    bottom: 24px; left: 44px; right: 44px;
+    display: flex; justify-content: space-between; align-items: center;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    padding-top: 10px;
+  }
+  .folio { font-size: 11px; letter-spacing: 0.15em; color: var(--mid-gray); }
+  .folio-dark { font-size: 11px; letter-spacing: 0.15em; color: rgba(255,255,255,0.35); }
+  .running-head { font-size: 11px; letter-spacing: 0.15em; color: var(--mid-gray); text-transform: uppercase; }
+  .running-head-dark { font-size: 11px; letter-spacing: 0.15em; color: rgba(255,255,255,0.35); text-transform: uppercase; }
+
+  /* interview card */
+  .interview-card {
+    background: var(--samsung-pale);
+    border-left: 4px solid var(--samsung-blue);
+    padding: 20px 22px;
+    margin: 20px 0;
+  }
+  .interview-q {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 11px; font-weight: 500;
+    color: var(--samsung-blue);
+    letter-spacing: 0.1em;
+    margin-bottom: 10px;
+  }
+  .interview-a {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 13.5px; font-weight: 300;
+    color: var(--ink); line-height: 1.95;
+  }
+  .interview-name {
+    font-size: 11px; color: var(--mid-gray);
+    letter-spacing: 0.12em;
+    margin-top: 12px;
+  }
+
+  /* data bar */
+  .data-row {
+    display: flex; align-items: center;
+    gap: 12px; margin-bottom: 14px;
+  }
+  .data-label {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 13px; font-weight: 400;
+    color: #fff; width: 120px; flex-shrink: 0;
+    line-height: 1.5;
+  }
+  .data-bar-bg {
+    flex: 1; height: 6px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 3px; overflow: hidden;
+  }
+  .data-bar-fill {
+    height: 100%; border-radius: 3px;
+    background: linear-gradient(90deg, var(--samsung-light), var(--samsung-gold));
+  }
+  .data-pct {
+    font-size: 13px; font-weight: 600;
+    color: var(--samsung-gold);
+    width: 36px; text-align: right; flex-shrink: 0;
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 08: CHAPTER 2 OPENER                  -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" style="background:var(--samsung-navy);display:flex;flex-direction:column;min-height:794px;position:relative;">
+  <div class="page-label">p.08</div>
+
+  <!-- Full-bleed geometric illustration: hexagonal honeycomb / warmth -->
+  <div style="flex:1;position:relative;overflow:hidden;">
+    <svg width="559" height="794" viewBox="0 0 559 794" fill="none" style="position:absolute;top:0;left:0;width:100%;height:100%;">
+      <rect width="559" height="794" fill="#003087"/>
+
+      <!-- Honeycomb grid — warmth / family / community -->
+      <!-- Each hexagon: flat-top, radius ~46px, center spacing: w=80, h=70 -->
+      <!-- Row 1 -->
+      <g opacity="0.12" stroke="white" stroke-width="0.8" fill="none">
+        <polygon points="80,60 120,37 160,60 160,107 120,130 80,107"/>
+        <polygon points="160,60 200,37 240,60 240,107 200,130 160,107"/>
+        <polygon points="240,60 280,37 320,60 320,107 280,130 240,107"/>
+        <polygon points="320,60 360,37 400,60 400,107 360,130 320,107"/>
+        <polygon points="400,60 440,37 480,60 480,107 440,130 400,107"/>
+        <polygon points="480,60 520,37 560,60 560,107 520,130 480,107"/>
+        <!-- Row 1 offset -->
+        <polygon points="40,130 80,107 120,130 120,177 80,200 40,177"/>
+        <polygon points="120,130 160,107 200,130 200,177 160,200 120,177"/>
+        <polygon points="200,130 240,107 280,130 280,177 240,200 200,177"/>
+        <polygon points="280,130 320,107 360,130 360,177 320,200 280,177"/>
+        <polygon points="360,130 400,107 440,130 440,177 400,200 360,177"/>
+        <polygon points="440,130 480,107 520,130 520,177 480,200 440,177"/>
+        <!-- Row 2 -->
+        <polygon points="80,200 120,177 160,200 160,247 120,270 80,247"/>
+        <polygon points="160,200 200,177 240,200 240,247 200,270 160,247"/>
+        <polygon points="240,200 280,177 320,200 320,247 280,270 240,247"/>
+        <polygon points="320,200 360,177 400,200 400,247 360,270 320,247"/>
+        <polygon points="400,200 440,177 480,200 480,247 440,270 400,247"/>
+        <!-- Row 2 offset -->
+        <polygon points="40,270 80,247 120,270 120,317 80,340 40,317"/>
+        <polygon points="120,270 160,247 200,270 200,317 160,340 120,317"/>
+        <polygon points="200,270 240,247 280,270 280,317 240,340 200,317"/>
+        <polygon points="280,270 320,247 360,270 360,317 320,340 280,317"/>
+        <polygon points="360,270 400,247 440,270 440,317 400,340 360,317"/>
+        <polygon points="440,270 480,247 520,270 520,317 480,340 440,317"/>
+        <!-- Row 3 -->
+        <polygon points="80,340 120,317 160,340 160,387 120,410 80,387"/>
+        <polygon points="160,340 200,317 240,340 240,387 200,410 160,387"/>
+        <polygon points="240,340 280,317 320,340 320,387 280,410 240,387"/>
+        <polygon points="320,340 360,317 400,340 400,387 360,410 320,387"/>
+        <polygon points="400,340 440,317 480,340 480,387 440,410 400,387"/>
+      </g>
+
+      <!-- Highlighted hexagons — warm glowing cells -->
+      <polygon points="200,270 240,247 280,270 280,317 240,340 200,317" fill="#0066B3" opacity="0.5"/>
+      <polygon points="280,270 320,247 360,270 360,317 320,340 280,317" fill="#0066B3" opacity="0.4"/>
+      <polygon points="240,200 280,177 320,200 320,247 280,270 240,247" fill="#1A5BA0" opacity="0.45"/>
+      <polygon points="160,200 200,177 240,200 240,247 200,270 160,247" fill="#0055A0" opacity="0.3"/>
+      <polygon points="320,200 360,177 400,200 400,247 360,270 320,247" fill="#0055A0" opacity="0.3"/>
+
+      <!-- Gold accent hex center -->
+      <polygon points="240,130 280,107 320,130 320,177 280,200 240,177" fill="#C8A96E" opacity="0.2"/>
+      <polygon points="240,130 280,107 320,130 320,177 280,200 240,177" stroke="#C8A96E" stroke-width="1.2" fill="none" opacity="0.5"/>
+
+      <!-- Large chapter number watermark -->
+      <text x="390" y="560" font-family="Georgia,serif" font-size="220" fill="white" opacity="0.04" font-weight="900">2</text>
+
+      <!-- Bottom gradient to dark -->
+      <defs>
+        <linearGradient id="covFade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="55%" stop-color="#003087" stop-opacity="0"/>
+          <stop offset="100%" stop-color="#001A50" stop-opacity="1"/>
+        </linearGradient>
+      </defs>
+      <rect width="559" height="794" fill="url(#covFade)"/>
+    </svg>
+
+    <!-- Chapter text overlay -->
+    <div style="position:absolute;bottom:120px;left:48px;right:48px;">
+      <div style="font-family:'Noto Sans KR',sans-serif;font-size:12px;font-weight:500;letter-spacing:0.3em;color:var(--samsung-gold);text-transform:uppercase;margin-bottom:16px;">
+        Chapter 02
+      </div>
+      <div style="width:36px;height:2px;background:var(--samsung-gold);margin-bottom:28px;"></div>
+      <div style="font-family:'Noto Serif KR',serif;font-size:13px;font-weight:300;color:rgba(255,255,255,0.45);letter-spacing:0.12em;margin-bottom:14px;">
+        우리회사 삼성생명의
+      </div>
+      <div style="font-family:'Noto Serif KR',serif;font-size:42px;font-weight:900;color:#fff;line-height:1.15;letter-spacing:-0.01em;">
+        조직문화
+      </div>
+      <div style="font-family:'Noto Serif KR',serif;font-size:15px;font-weight:300;color:rgba(255,255,255,0.4);margin-top:22px;line-height:1.9;letter-spacing:0.06em;">
+        동료애와 가족애가 만들어낸 우리회사,<br>
+        그리고 더 강해지려는 노력의 기록
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer-dark">
+    <div class="folio-dark">08</div>
+    <div class="running-head-dark">우리회사 삼성생명의 조직문화</div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 09: 동료애와 가족애 — intro text       -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" style="background:var(--warm-white);min-height:794px;position:relative;">
+  <div class="page-label">p.09</div>
+
+  <!-- Illustration: interlocking rings / bonds -->
+  <div style="height:268px;position:relative;overflow:hidden;background:#F0F5FA;">
+    <svg width="559" height="268" viewBox="0 0 559 268" fill="none" style="position:absolute;top:0;left:0;">
+      <rect width="559" height="268" fill="#EEF4FB"/>
+
+      <!-- Background grid -->
+      <line x1="0" y1="134" x2="559" y2="134" stroke="#C8D8E8" stroke-width="0.4"/>
+      <line x1="279" y1="0" x2="279" y2="268" stroke="#C8D8E8" stroke-width="0.4"/>
+
+      <!-- Venn-like interlocking circles — community / togetherness -->
+      <!-- Left circle -->
+      <circle cx="200" cy="134" r="90" stroke="#003087" stroke-width="1.5" fill="#003087" fill-opacity="0.08"/>
+      <!-- Right circle -->
+      <circle cx="360" cy="134" r="90" stroke="#0066B3" stroke-width="1.5" fill="#0066B3" fill-opacity="0.08"/>
+      <!-- Overlap fill -->
+      <clipPath id="leftClip"><circle cx="200" cy="134" r="90"/></clipPath>
+      <circle cx="360" cy="134" r="90" fill="#4A9FD4" fill-opacity="0.18" clip-path="url(#leftClip)"/>
+
+      <!-- Orbit rings around intersection -->
+      <ellipse cx="280" cy="134" rx="44" ry="44" stroke="#C8A96E" stroke-width="1" fill="none" opacity="0.6"/>
+      <ellipse cx="280" cy="134" rx="28" ry="28" stroke="#C8A96E" stroke-width="0.7" fill="none" opacity="0.4"/>
+      <circle  cx="280" cy="134" r="8" fill="#C8A96E" opacity="0.85"/>
+
+      <!-- Node dots on circle edges -->
+      <circle cx="200" cy="44" r="5" fill="#003087" opacity="0.6"/>
+      <circle cx="116" cy="134" r="4" fill="#003087" opacity="0.5"/>
+      <circle cx="200" cy="224" r="5" fill="#003087" opacity="0.6"/>
+      <circle cx="360" cy="44" r="5" fill="#0066B3" opacity="0.6"/>
+      <circle cx="444" cy="134" r="4" fill="#0066B3" opacity="0.5"/>
+      <circle cx="360" cy="224" r="5" fill="#0066B3" opacity="0.6"/>
+
+      <!-- Labels inside circles -->
+      <text x="160" y="130" font-family="'Noto Serif KR',serif" font-size="13" fill="#003087" opacity="0.7" text-anchor="middle">동료애</text>
+      <text x="160" y="148" font-family="'Noto Serif KR',serif" font-size="13" fill="#003087" opacity="0.7" text-anchor="middle">Colleague</text>
+      <text x="400" y="130" font-family="'Noto Serif KR',serif" font-size="13" fill="#0066B3" opacity="0.7" text-anchor="middle">가족애</text>
+      <text x="400" y="148" font-family="'Noto Serif KR',serif" font-size="13" fill="#0066B3" opacity="0.7" text-anchor="middle">Family</text>
+      <text x="280" y="128" font-family="'Noto Serif KR',serif" font-size="11" fill="#7A5500" opacity="0.85" text-anchor="middle">우리</text>
+      <text x="280" y="146" font-family="'Noto Serif KR',serif" font-size="11" fill="#7A5500" opacity="0.85" text-anchor="middle">문화</text>
+
+      <!-- Fade bottom -->
+      <defs>
+        <linearGradient id="ch2fade1" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="65%" stop-color="#EEF4FB" stop-opacity="0"/>
+          <stop offset="100%" stop-color="#FAFAF8" stop-opacity="1"/>
+        </linearGradient>
+      </defs>
+      <rect width="559" height="268" fill="url(#ch2fade1)"/>
+    </svg>
+  </div>
+
+  <div style="padding:30px 44px 70px;">
+    <div class="section-label">Chapter 02 · 01</div>
+    <div class="headline">동료애와 가족애가<br>만들어낸 우리회사</div>
+    <div class="body-text">
+      삼성생명에는 오래된 말이 있습니다. "여기서 일하는 사람들은 그냥 동료가 아니다." 입사 첫날부터 느끼는 온기, 점심 한 끼를 함께 나누는 자연스러움, 힘든 프로젝트를 마치고 나서 나누는 짧은 눈빛 — 그것들이 쌓여 하나의 문화가 됩니다.
+    </div>
+    <div class="pull-quote">
+      "동료가 힘들면 내 일도 잘 안 됩니다.<br>그래서 자연스럽게 손을 내밀게 됩니다."
+    </div>
+    <div class="body-text">
+      이것이 삼성생명이 오랜 시간 동안 지켜온 문화의 본질입니다. 제도나 규칙이 아니라, 사람과 사람 사이에서 자라난 따뜻함입니다.
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="folio">09</div>
+    <div class="running-head">우리회사 삼성생명의 조직문화</div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 10: 임직원 인터뷰                      -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" style="background:var(--warm-white);min-height:794px;position:relative;">
+  <div class="page-label">p.10</div>
+
+  <!-- Accent top bar -->
+  <div style="height:5px;background:linear-gradient(90deg,var(--samsung-navy),var(--samsung-light));"></div>
+
+  <div style="padding:36px 44px 70px;">
+    <div class="section-label">임직원 인터뷰</div>
+    <div class="headline" style="font-size:24px;margin-bottom:28px;">삼성생명 사람들이<br>말하는 우리 문화</div>
+
+    <!-- Interview card 1 -->
+    <div class="interview-card">
+      <div class="interview-q">Q. 삼성생명의 조직문화를 한마디로 표현한다면?</div>
+      <div class="interview-a">
+        "버티는 것이 아니라 같이 가는 느낌이라고 할까요. 일이 밀릴 때 누가 시키지 않아도 옆에서 도와주는 문화, 그게 처음엔 낯설었는데 이제는 제가 먼저 하게 되더라고요."
+      </div>
+      <div class="interview-name">— 영업지원팀 · 입사 7년차</div>
+    </div>
+
+    <!-- Interview card 2 -->
+    <div class="interview-card">
+      <div class="interview-q">Q. 가장 기억에 남는 협업의 순간이 있다면?</div>
+      <div class="interview-a">
+        "마감 전날 밤 다른 팀 동료가 먼저 연락을 해왔어요. '도울 게 있냐'고. 그 한마디가 정말 큰 힘이 됐습니다. 결과보다 그 마음이 오래 남아요."
+      </div>
+      <div class="interview-name">— 고객서비스본부 · 입사 12년차</div>
+    </div>
+
+    <!-- Interview card 3 -->
+    <div class="interview-card">
+      <div class="interview-q">Q. 신입 시절, 조직문화를 처음 느꼈던 순간은?</div>
+      <div class="interview-a">
+        "실수를 했을 때 혼나는 게 아니라 같이 해결하러 나서줬던 것. 그 경험이 이 회사에서 오래 일하고 싶다는 마음을 만들었습니다."
+      </div>
+      <div class="interview-name">— 디지털혁신팀 · 입사 3년차</div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="folio">10</div>
+    <div class="running-head">우리회사 삼성생명의 조직문화</div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 11: 조직문화 노력 — 네이비 배경        -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" style="background:var(--samsung-navy);min-height:794px;position:relative;">
+  <div class="page-label">p.11</div>
+
+  <!-- Illustration: timeline / activity flow -->
+  <div style="height:280px;position:relative;overflow:hidden;">
+    <svg width="559" height="280" viewBox="0 0 559 280" fill="none" style="position:absolute;top:0;left:0;">
+      <rect width="559" height="280" fill="#002070"/>
+
+      <!-- Central horizontal timeline -->
+      <line x1="44" y1="140" x2="515" y2="140" stroke="white" stroke-width="1" opacity="0.25"/>
+
+      <!-- Timeline nodes -->
+      <!-- Node 1 -->
+      <circle cx="110" cy="140" r="8" fill="#C8A96E"/>
+      <circle cx="110" cy="140" r="14" stroke="#C8A96E" stroke-width="0.8" fill="none" opacity="0.4"/>
+      <line x1="110" y1="126" x2="110" y2="80" stroke="#C8A96E" stroke-width="0.8" opacity="0.5"/>
+      <text x="110" y="72" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-size="10" fill="#C8A96E" opacity="0.85">조직문화</text>
+      <text x="110" y="86" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-size="10" fill="#C8A96E" opacity="0.85">진단 시작</text>
+
+      <!-- Node 2 -->
+      <circle cx="220" cy="140" r="8" fill="#4A9FD4"/>
+      <circle cx="220" cy="140" r="14" stroke="#4A9FD4" stroke-width="0.8" fill="none" opacity="0.4"/>
+      <line x1="220" y1="154" x2="220" y2="200" stroke="#4A9FD4" stroke-width="0.8" opacity="0.5"/>
+      <text x="220" y="212" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-size="10" fill="#4A9FD4" opacity="0.85">워크숍 &amp;</text>
+      <text x="220" y="226" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-size="10" fill="#4A9FD4" opacity="0.85">토론회</text>
+
+      <!-- Node 3 -->
+      <circle cx="340" cy="140" r="10" fill="#0066B3"/>
+      <circle cx="340" cy="140" r="18" stroke="#0066B3" stroke-width="1" fill="none" opacity="0.4"/>
+      <circle cx="340" cy="140" r="26" stroke="#0066B3" stroke-width="0.5" fill="none" opacity="0.2"/>
+      <line x1="340" y1="122" x2="340" y2="70" stroke="#4A9FD4" stroke-width="0.8" opacity="0.5"/>
+      <text x="340" y="62" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-size="10" fill="white" opacity="0.8">SCI 진단</text>
+      <text x="340" y="76" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-size="10" fill="white" opacity="0.8">전사 시행</text>
+
+      <!-- Node 4 -->
+      <circle cx="450" cy="140" r="8" fill="#C8A96E"/>
+      <circle cx="450" cy="140" r="14" stroke="#C8A96E" stroke-width="0.8" fill="none" opacity="0.4"/>
+      <line x1="450" y1="154" x2="450" y2="200" stroke="#C8A96E" stroke-width="0.8" opacity="0.5"/>
+      <text x="450" y="212" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-size="10" fill="#C8A96E" opacity="0.85">행동원칙</text>
+      <text x="450" y="226" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-size="10" fill="#C8A96E" opacity="0.85">선포</text>
+
+      <!-- Timeline arrows -->
+      <polygon points="515,136 525,140 515,144" fill="white" opacity="0.2"/>
+
+      <!-- Gradient bottom -->
+      <defs>
+        <linearGradient id="ch2fade2" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="60%" stop-color="#002070" stop-opacity="0"/>
+          <stop offset="100%" stop-color="#003087" stop-opacity="1"/>
+        </linearGradient>
+      </defs>
+      <rect width="559" height="280" fill="url(#ch2fade2)"/>
+    </svg>
+  </div>
+
+  <div style="padding:28px 44px 70px;">
+    <div class="section-label-light">Chapter 02 · 02</div>
+    <div class="headline-light">조직문화를 향한<br>관심과 노력</div>
+    <div class="body-text-light">
+      삼성생명은 좋은 문화가 저절로 유지되지 않는다는 것을 알았습니다. 그래서 매년 SCI(조직문화진단)를 통해 우리의 현재를 객관적으로 들여다봅니다. 설문만으로 끝내지 않고, 그 결과를 바탕으로 워크숍을 열고 토론하며 실천 방향을 찾아왔습니다.
+    </div>
+    <div class="pull-quote-light">
+      진단은 반성이 아닌 성장의 도구입니다.<br>
+      매년 우리가 어디에 있는지 확인하고,<br>더 나은 방향으로 함께 걷기 위해.
+    </div>
+  </div>
+
+  <div class="page-footer-dark">
+    <div class="folio-dark">11</div>
+    <div class="running-head-dark">우리회사 삼성생명의 조직문화</div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 12: SCI 진단 결과 데이터 시각화        -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" style="background:#001A50;min-height:794px;position:relative;">
+  <div class="page-label">p.12</div>
+
+  <!-- Radial chart illustration -->
+  <div style="height:320px;position:relative;overflow:hidden;">
+    <svg width="559" height="320" viewBox="0 0 559 320" fill="none" style="position:absolute;top:0;left:0;">
+      <rect width="559" height="320" fill="#001A50"/>
+
+      <!-- Radar background rings -->
+      <circle cx="279" cy="160" r="120" stroke="white" stroke-width="0.5" fill="none" opacity="0.08"/>
+      <circle cx="279" cy="160" r="90"  stroke="white" stroke-width="0.5" fill="none" opacity="0.08"/>
+      <circle cx="279" cy="160" r="60"  stroke="white" stroke-width="0.5" fill="none" opacity="0.1"/>
+      <circle cx="279" cy="160" r="30"  stroke="white" stroke-width="0.5" fill="none" opacity="0.1"/>
+
+      <!-- Axis lines (5 axes for 5 dimensions) -->
+      <!-- 0°: top -->
+      <line x1="279" y1="160" x2="279" y2="40"  stroke="white" stroke-width="0.5" opacity="0.15"/>
+      <!-- 72°: upper right -->
+      <line x1="279" y1="160" x2="393" y2="90"  stroke="white" stroke-width="0.5" opacity="0.15"/>
+      <!-- 144°: lower right -->
+      <line x1="279" y1="160" x2="350" y2="263" stroke="white" stroke-width="0.5" opacity="0.15"/>
+      <!-- 216°: lower left -->
+      <line x1="279" y1="160" x2="208" y2="263" stroke="white" stroke-width="0.5" opacity="0.15"/>
+      <!-- 288°: upper left -->
+      <line x1="279" y1="160" x2="165" y2="90"  stroke="white" stroke-width="0.5" opacity="0.15"/>
+
+      <!-- Data polygon (filled) — SCI result shape -->
+      <!-- Values: 협업85%, 소통78%, 신뢰82%, 몰입76%, 성장79% -->
+      <!-- 85% of 120 = 102 · 78%=93.6 · 82%=98.4 · 76%=91.2 · 79%=94.8 -->
+      <!-- top (0°): 279, 160-102 = 279,58 -->
+      <!-- upper-right (72°): 279+102·sin72, 160-102·cos72 = 279+97,160-31.5 = 376,128.5 -->
+      <!-- lower-right (144°): 279+93.6·sin144, 160+93.6·cos144 = 279+54.9,160+75.8 = 334,236 -->
+      <!-- lower-left  (216°): 279-91.2·sin36, 160+91.2·cos36 = 279-53.6,160+73.8 = 225,234 -->
+      <!-- upper-left  (288°): 279-94.8·sin72, 160-94.8·cos72 = 279-90.1,160-29.3 = 189,131 -->
+      <polygon
+        points="279,58 376,129 334,236 225,234 189,131"
+        fill="#0066B3" fill-opacity="0.3"
+        stroke="#4A9FD4" stroke-width="1.5"/>
+
+      <!-- Data points on polygon -->
+      <circle cx="279" cy="58"  r="5" fill="#C8A96E"/>
+      <circle cx="376" cy="129" r="5" fill="#4A9FD4"/>
+      <circle cx="334" cy="236" r="5" fill="#4A9FD4"/>
+      <circle cx="225" cy="234" r="5" fill="#4A9FD4"/>
+      <circle cx="189" cy="131" r="5" fill="#4A9FD4"/>
+
+      <!-- Axis labels -->
+      <text x="279" y="32"  text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-size="11" fill="#C8A96E">협업</text>
+      <text x="400" y="124" text-anchor="start"   font-family="'Noto Sans KR',sans-serif" font-size="11" fill="white" opacity="0.7">소통</text>
+      <text x="345" y="260" text-anchor="middle"  font-family="'Noto Sans KR',sans-serif" font-size="11" fill="white" opacity="0.7">신뢰</text>
+      <text x="200" y="260" text-anchor="middle"  font-family="'Noto Sans KR',sans-serif" font-size="11" fill="white" opacity="0.7">몰입</text>
+      <text x="148" y="124" text-anchor="end"     font-family="'Noto Sans KR',sans-serif" font-size="11" fill="white" opacity="0.7">성장</text>
+
+      <!-- Score labels on points -->
+      <text x="279" y="52" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#C8A96E" font-weight="bold">85</text>
+      <text x="390" y="122" font-family="Georgia,serif" font-size="9" fill="#4A9FD4">78</text>
+      <text x="338" y="253" font-family="Georgia,serif" font-size="9" fill="#4A9FD4" text-anchor="middle">82</text>
+      <text x="218" y="253" font-family="Georgia,serif" font-size="9" fill="#4A9FD4" text-anchor="middle">76</text>
+      <text x="175" y="126" font-family="Georgia,serif" font-size="9" fill="#4A9FD4" text-anchor="end">79</text>
+
+      <!-- Faint previous year polygon for comparison -->
+      <polygon
+        points="279,76 358,138 320,226 238,225 200,140"
+        fill="none" stroke="white" stroke-width="0.8" stroke-dasharray="3,3" opacity="0.2"/>
+
+      <!-- Legend -->
+      <line x1="44" y1="296" x2="64" y2="296" stroke="#4A9FD4" stroke-width="1.5"/>
+      <text x="70" y="300" font-family="'Noto Sans KR',sans-serif" font-size="9" fill="white" opacity="0.6">2024년</text>
+      <line x1="130" y1="296" x2="150" y2="296" stroke="white" stroke-width="0.8" stroke-dasharray="3,3" opacity="0.5"/>
+      <text x="156" y="300" font-family="'Noto Sans KR',sans-serif" font-size="9" fill="white" opacity="0.4">2023년</text>
+
+      <!-- Gradient bottom -->
+      <defs>
+        <linearGradient id="ch2fade3" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="70%" stop-color="#001A50" stop-opacity="0"/>
+          <stop offset="100%" stop-color="#001A50" stop-opacity="1"/>
+        </linearGradient>
+      </defs>
+      <rect width="559" height="320" fill="url(#ch2fade3)"/>
+    </svg>
+  </div>
+
+  <div style="padding:24px 44px 70px;">
+    <div class="section-label-light">SCI 조직문화 진단 결과</div>
+    <div style="font-family:'Noto Serif KR',serif;font-size:13px;font-weight:300;color:rgba(255,255,255,0.5);margin-bottom:24px;letter-spacing:0.06em;">
+      * 100점 만점 기준 · 2024년 전사 기준
+    </div>
+
+    <!-- Bar chart rows -->
+    <div class="data-row">
+      <div class="data-label">협업·상호지원</div>
+      <div class="data-bar-bg"><div class="data-bar-fill" style="width:85%;"></div></div>
+      <div class="data-pct">85</div>
+    </div>
+    <div class="data-row">
+      <div class="data-label">신뢰·심리적 안전</div>
+      <div class="data-bar-bg"><div class="data-bar-fill" style="width:82%;"></div></div>
+      <div class="data-pct">82</div>
+    </div>
+    <div class="data-row">
+      <div class="data-label">성장·학습 지향</div>
+      <div class="data-bar-bg"><div class="data-bar-fill" style="width:79%;"></div></div>
+      <div class="data-pct">79</div>
+    </div>
+    <div class="data-row">
+      <div class="data-label">소통·투명성</div>
+      <div class="data-bar-bg"><div class="data-bar-fill" style="width:78%;"></div></div>
+      <div class="data-pct">78</div>
+    </div>
+    <div class="data-row">
+      <div class="data-label">몰입·자율성</div>
+      <div class="data-bar-bg"><div class="data-bar-fill" style="width:76%;"></div></div>
+      <div class="data-pct">76</div>
+    </div>
+
+    <div class="divider-light" style="margin:24px 0 18px;"></div>
+    <div style="font-family:'Noto Serif KR',serif;font-size:13px;font-weight:300;color:rgba(255,255,255,0.55);line-height:1.9;">
+      협업 항목이 5개 영역 중 가장 높게 나타났습니다. 삼성생명 구성원들이 서로를 돕는 문화를 강점으로 인식하고 있다는 의미입니다.
+    </div>
+  </div>
+
+  <div class="page-footer-dark">
+    <div class="folio-dark">12</div>
+    <div class="running-head-dark">우리회사 삼성생명의 조직문화</div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 13: 조직문화 주요 활동                 -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" style="background:var(--warm-white);min-height:794px;position:relative;">
+  <div class="page-label">p.13</div>
+
+  <div style="height:5px;background:linear-gradient(90deg,var(--samsung-navy),var(--samsung-light));"></div>
+
+  <div style="padding:36px 44px 70px;">
+    <div class="section-label">Chapter 02 · 03</div>
+    <div class="headline">문화를 가꾸어온<br>주요 활동들</div>
+    <div class="body-text" style="margin-bottom:28px;">
+      삼성생명의 조직문화는 자연스럽게 자라났지만, 그것을 더 단단하게 다지기 위한 노력도 멈추지 않았습니다. 매년 반복되는 활동들이 문화를 하나의 습관으로 만들었습니다.
+    </div>
+
+    <!-- Activity cards -->
+    <!-- Card 1 -->
+    <div style="display:flex;gap:16px;margin-bottom:18px;align-items:flex-start;">
+      <div style="width:44px;height:44px;background:var(--samsung-navy);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <circle cx="10" cy="10" r="8" stroke="white" stroke-width="1.2" fill="none"/>
+          <circle cx="10" cy="10" r="3" fill="#C8A96E"/>
+          <line x1="10" y1="2" x2="10" y2="6"  stroke="white" stroke-width="1"/>
+          <line x1="10" y1="14" x2="10" y2="18" stroke="white" stroke-width="1"/>
+          <line x1="2" y1="10" x2="6" y2="10"   stroke="white" stroke-width="1"/>
+          <line x1="14" y1="10" x2="18" y2="10" stroke="white" stroke-width="1"/>
+        </svg>
+      </div>
+      <div>
+        <div style="font-family:'Noto Sans KR',sans-serif;font-size:13px;font-weight:700;color:var(--samsung-navy);margin-bottom:6px;">SCI 조직문화 진단</div>
+        <div class="body-text" style="font-size:13px;">매년 전사 대상으로 실시하는 조직문화 진단. 협업, 소통, 신뢰, 몰입, 성장 등 5개 영역을 측정하고 결과를 전 구성원과 공유합니다.</div>
+      </div>
+    </div>
+
+    <div style="height:1px;background:var(--light-rule);margin-bottom:18px;"></div>
+
+    <!-- Card 2 -->
+    <div style="display:flex;gap:16px;margin-bottom:18px;align-items:flex-start;">
+      <div style="width:44px;height:44px;background:var(--samsung-blue);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <rect x="2" y="5" width="16" height="12" rx="1" stroke="white" stroke-width="1.2" fill="none"/>
+          <line x1="2" y1="9" x2="18" y2="9" stroke="white" stroke-width="0.8"/>
+          <circle cx="6" cy="7" r="1" fill="#C8A96E"/>
+          <circle cx="10" cy="7" r="1" fill="white" opacity="0.5"/>
+          <circle cx="14" cy="7" r="1" fill="white" opacity="0.5"/>
+        </svg>
+      </div>
+      <div>
+        <div style="font-family:'Noto Sans KR',sans-serif;font-size:13px;font-weight:700;color:var(--samsung-navy);margin-bottom:6px;">조직문화 워크숍 &amp; 토론회</div>
+        <div class="body-text" style="font-size:13px;">진단 결과를 바탕으로 팀별, 본부별 토론을 진행합니다. 문제를 함께 정의하고 해결책을 찾는 과정 자체가 문화를 만드는 시간입니다.</div>
+      </div>
+    </div>
+
+    <div style="height:1px;background:var(--light-rule);margin-bottom:18px;"></div>
+
+    <!-- Card 3 -->
+    <div style="display:flex;gap:16px;margin-bottom:18px;align-items:flex-start;">
+      <div style="width:44px;height:44px;background:#1A5BA0;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <path d="M10 3 L13 8 L18 9 L14 13 L15 18 L10 15.5 L5 18 L6 13 L2 9 L7 8 Z" stroke="white" stroke-width="1.1" fill="none"/>
+          <circle cx="10" cy="10" r="2" fill="#C8A96E"/>
+        </svg>
+      </div>
+      <div>
+        <div style="font-family:'Noto Sans KR',sans-serif;font-size:13px;font-weight:700;color:var(--samsung-navy);margin-bottom:6px;">조직문화 우수사례 공유</div>
+        <div class="body-text" style="font-size:13px;">협업과 배려의 사례를 발굴하고 전사에 공유합니다. 좋은 문화는 이야기로 전파됩니다.</div>
+      </div>
+    </div>
+
+    <div style="height:1px;background:var(--light-rule);margin-bottom:18px;"></div>
+
+    <!-- Card 4 -->
+    <div style="display:flex;gap:16px;align-items:flex-start;">
+      <div style="width:44px;height:44px;background:#C8A96E;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <circle cx="7" cy="7" r="3.5" stroke="white" stroke-width="1.2" fill="none"/>
+          <circle cx="14" cy="13" r="3.5" stroke="white" stroke-width="1.2" fill="none"/>
+          <line x1="10" y1="10" x2="11" y2="11" stroke="white" stroke-width="1"/>
+        </svg>
+      </div>
+      <div>
+        <div style="font-family:'Noto Sans KR',sans-serif;font-size:13px;font-weight:700;color:var(--samsung-navy);margin-bottom:6px;">리더십 &amp; 팔로어십 교육</div>
+        <div class="body-text" style="font-size:13px;">문화는 리더 혼자 만드는 것이 아닙니다. 리더와 구성원 모두가 함께 만들어가는 문화를 위한 정기 교육을 운영합니다.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="folio">13</div>
+    <div class="running-head">우리회사 삼성생명의 조직문화</div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 14: CHAPTER 2 CLOSING QUOTE           -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" style="background:var(--warm-white);min-height:794px;position:relative;display:flex;flex-direction:column;">
+  <div class="page-label">p.14</div>
+
+  <!-- Top illustration: abstract warmth — sunrise / arc -->
+  <div style="height:340px;position:relative;overflow:hidden;background:#EEF4FB;">
+    <svg width="559" height="340" viewBox="0 0 559 340" fill="none" style="position:absolute;top:0;left:0;">
+      <rect width="559" height="340" fill="#EEF4FB"/>
+
+      <!-- Concentric arcs — sunrise / horizon -->
+      <path d="M -20 310 A 300 300 0 0 1 579 310" stroke="#003087" stroke-width="0.6" fill="none" opacity="0.12"/>
+      <path d="M 30 310 A 250 250 0 0 1 529 310" stroke="#003087" stroke-width="0.6" fill="none" opacity="0.15"/>
+      <path d="M 80 310 A 200 200 0 0 1 479 310" stroke="#003087" stroke-width="0.8" fill="none" opacity="0.18"/>
+      <path d="M 130 310 A 150 150 0 0 1 429 310" stroke="#0066B3" stroke-width="0.8" fill="none" opacity="0.2"/>
+      <path d="M 180 310 A 100 100 0 0 1 379 310" stroke="#0066B3" stroke-width="1"   fill="none" opacity="0.25"/>
+      <path d="M 230 310 A 50 50  0 0 1 329 310"  stroke="#4A9FD4" stroke-width="1.2" fill="none" opacity="0.35"/>
+
+      <!-- Gradient arc fill — warm sunrise -->
+      <defs>
+        <radialGradient id="sunGrad" cx="50%" cy="100%" r="60%">
+          <stop offset="0%"   stop-color="#C8A96E" stop-opacity="0.25"/>
+          <stop offset="40%"  stop-color="#4A9FD4" stop-opacity="0.12"/>
+          <stop offset="100%" stop-color="#EEF4FB" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="559" height="340" fill="url(#sunGrad)"/>
+
+      <!-- Gold dot at horizon center -->
+      <circle cx="279" cy="310" r="6" fill="#C8A96E" opacity="0.9"/>
+      <circle cx="279" cy="310" r="12" stroke="#C8A96E" stroke-width="1" fill="none" opacity="0.4"/>
+      <circle cx="279" cy="310" r="20" stroke="#C8A96E" stroke-width="0.5" fill="none" opacity="0.2"/>
+
+      <!-- Horizontal land line -->
+      <line x1="0" y1="310" x2="559" y2="310" stroke="#003087" stroke-width="0.8" opacity="0.2"/>
+
+      <!-- Fade to white bottom -->
+      <defs>
+        <linearGradient id="ch2fade4" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="75%" stop-color="#EEF4FB" stop-opacity="0"/>
+          <stop offset="100%" stop-color="#FAFAF8" stop-opacity="1"/>
+        </linearGradient>
+      </defs>
+      <rect width="559" height="340" fill="url(#ch2fade4)"/>
+    </svg>
+  </div>
+
+  <div style="flex:1;padding:32px 44px 70px;display:flex;flex-direction:column;justify-content:center;">
+    <div class="section-label">Chapter 02 · 마무리</div>
+    <div class="divider" style="margin:0 0 24px;"></div>
+    <div class="pull-quote" style="font-size:20px;line-height:1.85;">
+      "좋은 문화는 누군가 만드는 것이 아니라,<br>
+      모두가 함께 살아가는 방식입니다."
+    </div>
+    <div class="body-text" style="margin-top:20px;">
+      삼성생명의 조직문화는 완성된 것이 아닙니다. 지금 이 순간에도, 우리 각자의 작은 선택들로 계속해서 만들어지고 있습니다. 다음 챕터에서는 그 문화의 핵심 — '남의 일을 내 일처럼' 이 무엇을 의미하는지를 더 깊이 들여다봅니다.
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="folio">14</div>
+    <div class="running-head">우리회사 삼성생명의 조직문화</div>
+  </div>
+</div>
+
+</body>
+</html>
